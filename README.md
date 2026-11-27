@@ -24,6 +24,10 @@ An unofficial English translation patch for 姉小路直子と銀色の死神.
 3. Run the patch installer and follow the instructions.
 4. Launch the game normally.
 
+## Translation
+
+Translated using AI-assisted tools, including ChatGPT GPT-6.2, with extensive Japanese-source review, editing and Windows compatibility testing.
+
 ## Known limitations
 
 - The 960×540 (DBD) display mode does not support translated interface graphics. Story dialogue and choices remain in English, but some menus will appear in Japanese. Please use a higher resolution.
