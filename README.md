@@ -30,10 +30,6 @@ An unofficial English translation patch for 姉小路直子と銀色の死神.
 - Not every route has been individually gameplay-tested.
 - Minor translation or formatting issues may remain.
 
-## Translation approach
-
-The translation aims to preserve the original Japanese meaning, character personalities, relationships, and tone while providing a natural English reading experience. Japanese honorifics and forms of address have been retained where appropriate.
-
 ## Disclaimer
 
 This is an unofficial fan translation and is not affiliated with the original developer or publisher.
