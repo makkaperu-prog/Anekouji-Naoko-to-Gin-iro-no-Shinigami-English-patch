@@ -30,7 +30,7 @@ Translated using AI-assisted tools, including ChatGPT GPT-6.2, with extensive Ja
 
 ## Known limitations
 
-- The 960×540 (DBD) display mode does not support translated interface graphics. Story dialogue and choices remain in English, but some menus will appear in Japanese. Please use a higher resolution.
+- Any resolution smaller than 1024x 576 does not support translated interface graphics. Story dialogue and choices remain in English, but some menus will appear in Japanese. Please use a higher resolution.
 - Not every route has been individually gameplay-tested.
 - Minor translation or formatting issues may remain.
 
