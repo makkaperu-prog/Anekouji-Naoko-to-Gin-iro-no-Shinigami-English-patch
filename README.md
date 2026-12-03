@@ -1,6 +1,7 @@
 # Anekouji Naoko to Gin'iro no Shinigami — English Patch
 
 An unofficial English translation patch for 姉小路直子と銀色の死神.
+https://vndb.org/v16066
 
 ## Features
 
